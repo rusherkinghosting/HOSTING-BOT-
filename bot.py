@@ -37,7 +37,7 @@ except Exception:
 
 PANEL_VERSION = "2.1.3"
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9007829948:AAF33Ef19MY7geV_WIrEnqWpBhzBm2V3j0A").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8600557449:AAHrrlQ-2qzJ2QsIflWAYkEzs10yKLk4Tls").strip()
 if not BOT_TOKEN:
     raise SystemExit("BOT_TOKEN is required.")
 
